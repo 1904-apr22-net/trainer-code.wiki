@@ -23,6 +23,7 @@ April 26 2019 Arlington .NET / Nick Escalona
 * class library
 * contains all business logic
 * contains entity classes (customer, order, store, product, etc.)
+* documentation with XML comments
 * has no dependency on UI or any input/output considerations
 
 ### user interface
