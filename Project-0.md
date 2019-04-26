@@ -29,6 +29,7 @@ April 26 2019 Arlington .NET / Nick Escalona
 * interactive console application
 * has only display- and input-related code
 * low-priority component, will be replaced when we move to project 1
+* recommend using repository pattern for separation of concerns
 
 ### test
 * use TDD for some of the application
