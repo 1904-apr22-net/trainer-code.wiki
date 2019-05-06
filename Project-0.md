@@ -10,7 +10,6 @@ April 26 2019 Arlington .NET / Nick Escalona
 * display all order history of a customer
 * display order history sorted by earliest, latest, cheapest, most expensive
 * display some statistics based on order history
-* search customers by name
 * persistent data (SQL)
 * input validation
 * exception handling
