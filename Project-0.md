@@ -1,5 +1,5 @@
 # project 0: store application
-April 26 2019 Arlington .NET / Nick Escalona
+April 22 2019 Arlington .NET / Nick Escalona
 
 ## functionality
 * place orders to store locations for customers
